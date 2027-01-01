@@ -128,7 +128,7 @@ BOOL DoScaling(ULONG initialAVMode) {
 		
 		// Does this XBE need widescreen forced?
 		if (g_WidescreenEnabled && g_pTargetXbeTitleConfigOptions != NULL && (*g_pTargetXbeTitleConfigOptions).forceWidescreen) {
-			scalerMode = SCALE_MODE_640x480_16x9_720;
+			scalerMode = SCALE_MODE_640x576_16x9_720;
 		}
 	}
 	// 640x576 16:9 modes
@@ -141,7 +141,7 @@ BOOL DoScaling(ULONG initialAVMode) {
 		
 		// Does this XBE need widescreen forced?
 		if (g_WidescreenEnabled && g_pTargetXbeTitleConfigOptions != NULL && (*g_pTargetXbeTitleConfigOptions).forceWidescreen) {
-			scalerMode = SCALE_MODE_640x480_16x9_720;
+			scalerMode = SCALE_MODE_720x576_16x9_720;
 		}
 	}
 	// 720x576 16:9 modes
