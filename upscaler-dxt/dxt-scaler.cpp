@@ -52,14 +52,16 @@ unsigned long hookedAvSetDisplayMode(void* RegisterBase, unsigned long Step, uns
 	UINT i = 0;
 	
 	// Call the real kernel function on behalf of the XBE
-	retVal = AvSetDisplayMode(RegisterBase, Step, Mode, Format, Pitch, NULL); // I forget why I nulled the framebuffer
+	retVal = AvSetDisplayMode(RegisterBase, Step, Mode, Format, Pitch, FrameBuffer);
 
 #if SCALER_DO_AUTOMATIC_SCALING	
 
-	// Proceed as normal
-	Sleep(2);
+	if (retVal == 0) {
+		// Proceed as normal
+		Sleep(2);
 
-	DoScaling(0);
+		DoScaling(0);
+	}
 #endif // SCALER_DO_AUTOMATIC_SCALING
 	
 	return retVal;
