@@ -197,9 +197,9 @@ There are a few gotchas when scaling:
 
 * Games that use XMV videos in their intros will have a black screen instead of the video if 480p is not enabled. This is why 480p is required to be on.  
 * Some games hang or freeze when scaling is applied. I’ve got no idea why. This seems to mainly affect games made by EA.  
-* EvoX and Unleash X dashboards freeze if scaling is applied  
+* The Unleash X dashboard freezes if scaling is applied. To avoid this problem Unleash X is specifically ignored and wont be scaled.
 * Some games implement their own memory management and crash if XBDM is running on retail hardware
-* AV mode 0x88110F01 (AV_MODE_640x480_FPAR_TO_480P) doesn't scale properly. This seems to be a fault of the GPU?
+* AV mode 0x88110F01 (AV_MODE_640x480_FPAR_TO_480P) doesn't scale properly. This seems to be a fault of the GPU? A temporary workaround has been implmented in v1.01 to avoid the issue.
 
 # Methodology
 
