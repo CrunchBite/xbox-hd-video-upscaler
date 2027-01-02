@@ -53,8 +53,8 @@ typedef struct titleConfigOptions_s{
 
 #define titleConfigs_SIZE 7
 const titleConfigOptions titleConfigs[titleConfigs_SIZE] = {
-	{0x4541005B, true, false, true, 60000},         // 4541005B EA-091	Burnout 3: Takedown
-	{0x4541084B, true, false, true, 60000},         // 4541084B EA-2123	Burnout 3: Takedown
+	{0x4541005B, true, false, true, false, 60000},         // 4541005B EA-091	Burnout 3: Takedown
+	{0x4541084B, true, false, true, false, 60000},         // 4541084B EA-2123	Burnout 3: Takedown
 	{0x4D530064, true, true, true, true, 0},        // 4D530064 MS-100  Halo 2
 	//{0x00CB2013, false, false, false, false, 0},    // 00CB2013 HDTV Test App 2
 	{0x9E115330, false, false, false, false, 0},    // 9E115330 UnleashX						Hangs, seems to crash XBDM
