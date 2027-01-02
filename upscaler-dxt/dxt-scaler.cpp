@@ -51,6 +51,12 @@ unsigned long hookedAvSetDisplayMode(void* RegisterBase, unsigned long Step, uns
 	ULONG retVal = 0;
 	UINT i = 0;
 	
+	// Lets just avoid that pesky 480p FPAR issue by forcing 480i 16x9 FPAR ;)
+	if (Mode == 0x88110F01) {
+		// Nope, not today
+		Mode = 0x180F0D12;
+	}
+
 	// Call the real kernel function on behalf of the XBE
 	retVal = AvSetDisplayMode(RegisterBase, Step, Mode, Format, Pitch, FrameBuffer);
 
